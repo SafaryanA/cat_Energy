@@ -1,0 +1,17 @@
+@import url(./fonts/fonts.css);
+:root {
+	--accent: #68b738;
+	--accent-hover: #5eaa2f;
+	--index: calc(1vw + 1vh);
+}
+body {
+	width: 100%;
+	overflow-x: hidden;
+}
+.container {
+	max-width: 1230px;
+	margin: 0 auto;
+}
+.mobile-menu {
+	display: none;
+}

@@ -1,0 +1,17 @@
+@font-face {
+    font-family: 'Arial';
+    src: url('ArialMT.woff2') format('woff2'),
+        url('ArialMT.svg#ArialMT') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+	font-family: 'Oswald';
+	src: url('Oswald-Regular.woff2') format('woff2'),
+			url('Oswald-Regular.svg#Oswald-Regular') format('svg');
+	font-weight: regular;
+	font-style: normal;
+	font-display: swap;
+}
+

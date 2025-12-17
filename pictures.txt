@@ -1,0 +1,57 @@
+<picture>
+						<!-- === Desktop (≥1440px) === -->
+						<source
+							media="(min-width: 1440px)"
+							type="image/avif"
+							srcset="./images/po/1x-1.avif 1x, ./images/po/2x-1.avif 2x"
+							sizes="100vw"
+						/>
+						<source
+							media="(min-width: 1440px)"
+							type="image/webp"
+							srcset="./images/po/1x-1.webp 1x, ./images/po/2x-1.webp 2x"
+							sizes="100vw"
+						/>
+						<source
+							media="(min-width: 1440px)"
+							srcset="./images/po/1x-1.png 1x, ./images/po/2x-1.png 2x"
+							sizes="100vw"
+						/>
+					
+						<!-- === Tablet (768px–1439px) === -->
+						<source
+							media="(min-width: 768px)"
+							type="image/avif"
+							srcset="./images/po/1x-2.avif 1x, ./images/po/2x-2.avif 2x"
+							sizes="100vw"
+						/>
+						<source
+							media="(min-width: 768px)"
+							type="image/webp"
+							srcset="./images/po/1x-2.webp 1x, ./images/po/2x-2.webp 2x"
+							sizes="100vw"
+						/>
+						<source
+							media="(min-width: 768px)"
+							srcset="./images/po/1x-2.png 1x, ./images/po/2x-2.png 2x"
+							sizes="100vw"
+						/>
+					
+						<!-- === Mobile (<768px) === -->
+						<source
+							type="image/avif"
+							srcset="./images/po/1x-1.avif 1x, ./images/po/2x-1.avif 2x"
+							sizes="100vw"
+						/>
+						<source
+							type="image/webp"
+							srcset="./images/po/1x-1.webp 1x, ./images/po/2x-1.webp 2x"
+							sizes="100vw"
+						/>
+						<img
+							src="./images/po/1x-2.png"
+							srcset="./images/po/1x-2.png 1x, ./images/po/2x-2.png 2x"
+							alt="Cat-Energy"
+						/>
+					</picture>
+					
